@@ -7,9 +7,7 @@ namespace LifeBangerApi.Database;
 /// <summary>
 /// Context for working with Postgres
 /// </summary>
-public class AppDbContext : DbContext
+public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(options)
 {
     public DbSet<Topic> Topics { get; set; }
-
-    public AppDbContext(DbContextOptions<AppDbContext> options) : base(options) { }
 }
