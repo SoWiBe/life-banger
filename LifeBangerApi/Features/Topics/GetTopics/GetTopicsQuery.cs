@@ -1,6 +1,5 @@
+using LifeBangerApi.Entities;
+
 namespace LifeBangerApi.Features.Topics.GetTopics;
 
-public class GetTopicsQuery
-{
-    
-}
+public record GetTopicsQuery();
