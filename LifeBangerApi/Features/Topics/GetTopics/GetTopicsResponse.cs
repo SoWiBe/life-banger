@@ -1,6 +1,6 @@
+using LifeBangerApi.Entities;
+
 namespace LifeBangerApi.Features.Topics.GetTopics;
 
-public class GetTopicsResponse
-{
-    
-}
+public record GetTopicsResponse(IReadOnlyList<TopicItemDto> Items, int Count);
+public record TopicItemDto(Guid Id, string Name);
